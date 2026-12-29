@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cradlejot Privacy Policy / 搖籃日誌 隱私權政策</title>
+<style>
+body{font:16px/1.7 system-ui,"Noto Sans TC",sans-serif;max-width:760px;margin:2em auto;padding:0 1em;color:#2a2533;background:#faf7f2}
+h1{font-size:1.5em}h2{font-size:1.15em;margin-top:1.6em}
+table{border-collapse:collapse;width:100%;background:#fff}td,th{border:1px solid #d8d2e0;padding:.4em .6em;text-align:left;vertical-align:top}
+.wrap{overflow-x:auto}hr{margin:3em 0;border:0;border-top:1px solid #d8d2e0}.muted{color:#6b6478}a{color:#5b4b8a}
+nav{background:#fff;border:1px solid #d8d2e0;border-radius:8px;padding:.5em 1em}
+</style>
+</head>
+<body>
+<!-- 公開版網址：TODO（GitHub Pages，照 play-launch「一個 repo 一頁」）；改了要同步推上去，並和 資料安全性表單.md 保持一致 -->
+<!-- TODO 上架前確認：同步伺服器正式主機所在地（下面先照其他 Hearthforge App 寫台灣）、Play 憑證驗證上線後伺服器實際存什麼 -->
+<nav><a href="#en">English</a> ｜ <a href="#zh">繁體中文</a> ｜ <a href="#delete">Delete your data / 刪除資料</a></nav>
+
+<h1 id="en">Cradlejot — Privacy Policy</h1>
+<p class="muted">App: Cradlejot (搖籃日誌), Android package <code>com.hearthforge.babylog</code>｜Developer: Hearthforge Studio (an individual developer)｜Effective: 2026-12-29｜Server location: Taiwan｜Contact: <a href="mailto:wuc623@gmail.com">wuc623@gmail.com</a></p>
+
+<h2>In short</h2>
+<p>Cradlejot is a baby log for parents and caregivers. Everything you record is stored on your phone. Nothing is sent to us unless you do one of two things yourself: turn on <b>Family Sync</b> (your baby's profile and records are then uploaded to our sync server so the family members you invite can see them), or send us a message through <b>Report a problem / Suggestion</b>. There are no accounts, no email or phone number is required, no ads, no analytics or advertising SDKs, and no AI.</p>
+
+<h2>Data that stays on your phone</h2>
+<p>By default the app works fully offline. The following is stored in the app's private storage on your device and is not sent to us:</p>
+<ul>
+<li>Baby profile: nickname, date of birth, sex, due date (optional), profile photo.</li>
+<li>Records: feeding (breast, bottle, formula, amounts, sides and durations), diapers (including stool colour and texture), sleep, pumping, solid foods (including allergens and reactions), temperature, medication, symptoms, doctor visits, activities and notes; growth measurements (height, weight, head circumference); milestones and diary entries; vaccination dates; running timers.</li>
+<li>Photos you attach to records or milestones.</li>
+<li>Reminders and app settings (language, text size, home-screen buttons).</li>
+</ul>
+
+<h2>Data that leaves your phone</h2>
+<div class="wrap"><table>
+<tr><th>Data</th><th>When</th><th>Where it goes and why</th><th>How long it is kept</th></tr>
+<tr><td><b>Family Sync (optional).</b> The baby profile and records listed above (nickname, date of birth, sex, due date, feeding, diaper, sleep, pumping, solids, temperature, medication, symptoms, doctor visits, activities, notes, growth, milestones, vaccinations, reminders, custom activity types, running timers), plus the display name you give your device (for example "Mum") and the author name on each record.<br><b>Photos are not uploaded</b>; only the text of your records is.</td><td>Only after you create a family or join one with an invite code, and from then on whenever the app syncs</td><td>Our sync server, for one purpose: keeping the records the same on the devices of the family members you invited. We do not read them for any other purpose</td><td>Until the family is deleted (see <a href="#delete">Deleting your data</a>). A record you delete in the app is marked as deleted on the server so the other devices remove it too; it is erased from the server together with the family</td></tr>
+<tr><td>A random device token (the server stores only a SHA-256 hash of it), your family's ID and its invite code</td><td>When you create or join a family</td><td>Our sync server, to recognise your device without an account or password. Invite codes expire after 24 hours</td><td>Until your device leaves the family or the family is deleted</td></tr>
+<tr><td>IP address</td><td>Every connection to our servers</td><td>Used only to limit how many times one address can create or join families per hour (abuse prevention). Not used to work out your location</td><td>Held in server memory only, cleared every hour; not written to disk by our software</td></tr>
+<tr><td>Google Play purchase token (if you buy Premium and use Family Sync)</td><td>When the app checks your family's Premium status</td><td>Our sync server checks it with Google Play to confirm the purchase so that the whole family gets Premium. We never receive your card number or billing details</td><td>The token and its status are kept while your family exists</td></tr>
+<tr><td>What you write in <b>Settings → Report a problem / Suggestion</b> (up to 1,000 characters), an optional contact email, and the app version, Android version, phone model and language</td><td>Only when you press Send</td><td>Our feedback server, to fix problems and improve the app. We reply only if you left an email</td><td>Until the issue is handled. No IP address or device identifier is stored with it. You can email us to have it deleted</td></tr>
+</table></div>
+<p>All of the above is sent over an encrypted connection (HTTPS). We do not sell this data, do not use it for advertising or profiling, and do not share it with third parties. The only people who can see your synced records are the family members you invited. If a server error occurs we log the error type only, never the content of your records.</p>
+
+<h2>Children's data</h2>
+<p>Cradlejot is made for adults: parents and caregivers. It is not directed at children and children are not expected to use it. The records are about a baby, and some of them are health-related (date of birth, feeding, stools, temperature, medication, growth). This information is entered and controlled entirely by the parent or caregiver; we never collect anything from a child directly. We do not sell it, do not use it for advertising, and do not build profiles from it. It leaves your phone only if you choose to turn on Family Sync, and you can delete it at any time.</p>
+
+<h2>Payments</h2>
+<p>Subscriptions and the one-time Premium purchase are handled by Google Play. We never see your card number, billing address or Google account password. The app learns from Google Play only whether you have Premium. Google's handling of payment data is covered by Google's own privacy policy.</p>
+
+<h2>Notifications, backups and permissions</h2>
+<ul>
+<li><b>Notifications</b>: reminders and timer notifications are created on your phone. We do not use a push-notification service and do not hold a push token for your device.</li>
+<li><b>Backup files</b>: when you export a backup, the file is created on your phone and saved or shared wherever you choose. We do not receive a copy.</li>
+<li><b>Android automatic backup</b>: if you have Android backup turned on, Android may back up the app's data to your own Google account so it can be restored on a new phone. That backup is managed by Google under your account; we cannot access it.</li>
+<li><b>Photos</b>: you choose photos with Android's system picker; the app does not get access to your whole photo library.</li>
+<li><b>Internet</b>: used only for Family Sync, feedback and Google Play purchases.</li>
+</ul>
+
+<h2 id="delete">Deleting your data</h2>
+<ul>
+<li><b>On your phone</b>: delete individual records in the app, or remove everything by clearing the app's storage in Android settings or uninstalling the app.</li>
+<li><b>On the sync server</b>: go to <b>Settings → Family sharing</b> and leave the family. Your device is removed straight away. When the last device leaves, the family and every record stored for it on the server are deleted. Any member of the family can also remove a device. Data already on each phone is not affected.</li>
+<li><b>By request</b>: if you can no longer open the app (for example you uninstalled it without leaving the family), email <a href="mailto:wuc623@gmail.com">wuc623@gmail.com</a> and ask us to delete your family's data or your feedback message. We will ask for enough detail to find the right family (such as a current invite code or the device names in it) and delete it within 30 days.</li>
+</ul>
+
+<h2>Not a medical device</h2>
+<p>Cradlejot is a record-keeping tool. The stool colour card, growth data, vaccination schedule, reminders and any other information in the app are for reference only. They are not a diagnosis or medical advice and do not replace a doctor. If you are worried about your baby's health, contact a healthcare professional.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes we will update this page and the effective date above. If we start collecting anything new, we will say so here before the change takes effect.</p>
+
+<hr>
+
+<h1 id="zh" lang="zh-Hant">「搖籃日誌 Cradlejot」隱私權政策</h1>
+<div lang="zh-Hant">
+<p class="muted">App：搖籃日誌（Cradlejot），Android 套件名 <code>com.hearthforge.babylog</code>｜開發者：Hearthforge Studio（個人開發者）｜生效日：2026-12-29｜伺服器位置：台灣｜聯絡信箱：<a href="mailto:wuc623@gmail.com">wuc623@gmail.com</a></p>
+
+<h2>一句話</h2>
+<p>搖籃日誌是給家長與照顧者用的寶寶紀錄。你記的每一筆都存在你的手機上。只有兩種情況資料會傳給我們，而且都是你自己動手才會發生：開啟<b>「家人同步」</b>（寶寶資料與紀錄會上傳到我們的同步伺服器，讓你邀請的家人看得到），或在<b>「回報問題／建議」</b>按下送出。不用帳號，不需要 email 或電話，沒有廣告，沒有分析或廣告 SDK，也不使用 AI。</p>
+
+<h2>只存在手機上的資料</h2>
+<p>預設情況下 App 完全離線就能用。下列資料存在你手機上 App 的私有空間，不會傳給我們：</p>
+<ul>
+<li>寶寶資料：暱稱、生日、性別、預產期（選填）、頭像照片。</li>
+<li>紀錄：餵奶（親餵、瓶餵、配方奶、奶量、左右邊與時長）、尿布（含大便顏色與性狀）、睡眠、擠奶、副食品（含過敏原與反應）、體溫、用藥、症狀、就醫、活動、備註；成長（身高、體重、頭圍）；里程碑與日記；疫苗接種日期；進行中的計時。</li>
+<li>你附在紀錄或里程碑上的照片。</li>
+<li>提醒與 App 設定（語言、字級、首頁按鈕）。</li>
+</ul>
+
+<h2>離開手機的資料</h2>
+<div class="wrap"><table>
+<tr><th>資料</th><th>什麼時候送出</th><th>送去哪裡、做什麼</th><th>保留多久</th></tr>
+<tr><td><b>家人同步（選用）。</b>上面列的寶寶資料與紀錄（暱稱、生日、性別、預產期、餵奶、尿布、睡眠、擠奶、副食品、體溫、用藥、症狀、就醫、活動、備註、成長、里程碑、疫苗、提醒、自訂活動種類、進行中的計時），加上你幫這台裝置取的顯示名稱（例如「媽媽」）與每筆紀錄的記錄者名稱。<br><b>照片不會上傳</b>，只傳紀錄的文字內容。</td><td>只有在你建立家庭、或用邀請碼加入家庭之後；之後每次同步時</td><td>我們的同步伺服器，目的只有一個：讓你邀請的家人各自的裝置上紀錄一致。我們不會為了其他目的查看</td><td>保存到這個家庭被刪除為止（見<a href="#delete-zh">刪除資料</a>）。你在 App 裡刪掉的紀錄，伺服器上會標記為已刪除，好讓其他裝置也跟著刪；它會在家庭被刪除時一併清除</td></tr>
+<tr><td>一把隨機產生的裝置 token（伺服器只存它的 SHA-256 雜湊）、家庭代號與邀請碼</td><td>建立或加入家庭時</td><td>我們的同步伺服器，用來在沒有帳號密碼的情況下認得你的裝置。邀請碼 24 小時後失效</td><td>到這台裝置退出家庭、或家庭被刪除為止</td></tr>
+<tr><td>IP 位址</td><td>每次連到我們的伺服器</td><td>只用來限制同一個位址每小時能建立或加入家庭的次數（防止濫用），不拿來推算你的位置</td><td>只放在伺服器記憶體，每小時清空；我們的程式不會把它寫入硬碟</td></tr>
+<tr><td>Google Play 購買憑證（你買了進階版而且有用家人同步時）</td><td>App 確認家庭的進階狀態時</td><td>我們的同步伺服器拿它向 Google Play 確認這筆購買，全家才能一起用進階功能。我們拿不到你的卡號或帳單資料</td><td>憑證與它的狀態保存到家庭被刪除為止</td></tr>
+<tr><td>你在<b>「設定 → 回報問題／建議」</b>寫的內容（最多 1000 字）、選填的聯絡 email，以及 App 版本、Android 版本、手機型號、語系</td><td>只有你按「送出」時</td><td>我們的回饋伺服器，只拿來修問題、改進 App；你留了 email 我們才會回信</td><td>保存到問題處理完畢；不會連同 IP 或裝置識別碼一起存。可以寫信要求刪除</td></tr>
+</table></div>
+<p>上表的資料都經由加密連線（HTTPS）傳送。我們不出售這些資料、不用於廣告或建立個人檔案、不提供給第三方。看得到你同步紀錄的人，只有你邀請加入家庭的成員。伺服器發生錯誤時只記錄錯誤類型，不記錄紀錄內容。</p>
+
+<h2>兒童的資料</h2>
+<p>搖籃日誌的對象是成人，也就是家長與照顧者；它不是給兒童使用的 App，也不預期兒童會使用。紀錄的內容是關於寶寶的，其中一部分與健康有關（生日、餵食、排便、體溫、用藥、成長）。這些資料完全由家長或照顧者輸入與控管，我們不會直接向兒童蒐集任何資料；不出售、不用於廣告、不拿來建立個人檔案。只有你自己開啟家人同步時它才會離開手機，而且你隨時可以刪除。</p>
+
+<h2>付費</h2>
+<p>訂閱與一次買斷都由 Google Play 處理。我們看不到你的卡號、帳單地址或 Google 帳號密碼；App 只會從 Google Play 得知你有沒有進階版。Google 如何處理付款資料，見 Google 的隱私權政策。</p>
+
+<h2>通知、備份與權限</h2>
+<ul>
+<li><b>通知</b>：提醒與計時通知都是在你的手機上產生的本機通知。我們不使用推播服務，也沒有你裝置的推播 token。</li>
+<li><b>備份檔</b>：你匯出備份時，檔案在手機上產生，存到或分享到你自己選的位置，我們不會收到。</li>
+<li><b>Android 自動備份</b>：你有開 Android 備份的話，系統可能把 App 資料備份到你自己的 Google 帳戶，換手機時還原。這份備份由 Google 在你的帳戶下管理，我們存取不到。</li>
+<li><b>照片</b>：用 Android 系統的選取畫面挑照片，App 拿不到你整個相簿。</li>
+<li><b>網路</b>：只用於家人同步、回饋與 Google Play 購買。</li>
+</ul>
+
+<h2 id="delete-zh">刪除資料</h2>
+<ul>
+<li><b>手機上的</b>：在 App 裡逐筆刪除；或到 Android 設定清除 App 的儲存空間、解除安裝，就全部清掉。</li>
+<li><b>同步伺服器上的</b>：到<b>「設定 → 家人同步」</b>退出家庭，你的裝置會立刻被移除。最後一台裝置也退出時，這個家庭和它在伺服器上的所有紀錄會一起刪除。家庭裡的成員也可以移除其他裝置。各手機上已有的資料不受影響。</li>
+<li><b>寫信要求</b>：如果你已經打不開 App（例如沒退出家庭就解除安裝了），寫信到 <a href="mailto:wuc623@gmail.com">wuc623@gmail.com</a>，要求刪除你家庭的資料或你送過的回饋。我們會請你提供足以找到那個家庭的資訊（例如目前有效的邀請碼，或家庭裡的裝置名稱），並在 30 天內刪除。</li>
+</ul>
+
+<h2>非醫療器材</h2>
+<p>搖籃日誌是紀錄工具。大便顏色卡、成長數據、疫苗時程、提醒，以及 App 裡的其他資訊都只供紀錄與參考，不是診斷或醫療建議，不能取代醫師。擔心寶寶的健康狀況時，請諮詢醫療專業人員。</p>
+
+<h2>政策變更</h2>
+<p>政策有變動時會更新這一頁與上方的生效日。若開始蒐集新的資料，會在生效前先寫在這裡。</p>
+</div>
+</body>
+</html>
