@@ -21,7 +21,7 @@ nav{background:#fff;border:1px solid #d8d2e0;border-radius:8px;padding:.5em 1em}
 <p class="muted">App: Cradlejot (搖籃日誌), Android package <code>com.hearthforge.babylog</code>｜Developer: Hearthforge Studio (an individual developer)｜Effective: 2026-12-29｜Server location: Taiwan｜Contact: <a href="mailto:wuc623@gmail.com">wuc623@gmail.com</a></p>
 
 <h2>In short</h2>
-<p>Cradlejot is a baby log for parents and caregivers. Everything you record is stored on your phone. Nothing is sent to us unless you do one of two things yourself: turn on <b>Family Sync</b> (your baby's profile and records are then uploaded to our sync server so the family members you invite can see them), or send us a message through <b>Report a problem / Suggestion</b>. There are no accounts, no email or phone number is required, no ads, no analytics or advertising SDKs, and no AI.</p>
+<p>Cradlejot is a baby log for parents and caregivers. Everything you record is stored on your phone. Nothing is sent to us unless you do one of two things yourself: turn on <b>Family Sync</b> (your baby's profile and records are then uploaded to our sync server so the family members you invite can see them), or send us a message through <b>Report a problem / Suggestion</b>. There are no accounts, no email or phone number is required, no analytics SDK, and no AI. The free version shows a few ads through Google AdMob (see <a href="#ads">Ads</a>); your records are never shared with it.</p>
 
 <h2>Data that stays on your phone</h2>
 <p>By default the app works fully offline. The following is stored in the app's private storage on your device and is not sent to us:</p>
@@ -43,6 +43,11 @@ nav{background:#fff;border:1px solid #d8d2e0;border-radius:8px;padding:.5em 1em}
 </table></div>
 <p>All of the above is sent over an encrypted connection (HTTPS). We do not sell this data, do not use it for advertising or profiling, and do not share it with third parties. The only people who can see your synced records are the family members you invited. If a server error occurs we log the error type only, never the content of your records.</p>
 
+<h2 id="ads">Ads (free version)</h2>
+<p>The free version shows a small number of ads through <b>Google AdMob</b> (Google Mobile Ads SDK): one native ad at the end of the Stats and Growth screens, and a video ad only when you yourself tap "Watch an ad for 24 hours of Premium". There are no ads on the timeline, timers or logging forms, no pop-up ads, and Premium or the one-time "Remove ads" purchase removes the native ads. Video ads are muted.</p>
+<p>When an ad is requested, the Google Mobile Ads SDK collects and sends to Google: the device's advertising ID (or app set ID), your approximate location derived from your IP address, app interactions with the ads (views, taps), and diagnostic information (performance, crashes of the SDK). Google uses it to show and measure ads, for analytics and to prevent fraud. See Google's disclosure at https://developers.google.com/admob/android/play-data-disclosure and "How Google uses information from sites or apps that use our services" at https://policies.google.com/technologies/partner-sites. <b>None of your baby's records, names or health information is ever passed to the ad SDK, and ads are never personalised based on health data.</b> Ad content is limited to the PG rating and the dating, weight-loss, medicine and supplements, gambling and alcohol categories are blocked.</p>
+<p><b>Turning off personalised ads:</b> on Android open Settings → Privacy → Ads (or Google → Ads) and choose "Delete advertising ID" to stop personalised ads across apps. In the European Economic Area, the UK and Switzerland the app asks for your consent with Google's consent form before showing ads, and you can change your choice any time in the app under Settings → Privacy options. Buying Premium or "Remove ads" stops the native ads entirely.</p>
+
 <h2>Children's data</h2>
 <p>Cradlejot is made for adults: parents and caregivers. It is not directed at children and children are not expected to use it. The records are about a baby, and some of them are health-related (date of birth, feeding, stools, temperature, medication, growth). This information is entered and controlled entirely by the parent or caregiver; we never collect anything from a child directly. We do not sell it, do not use it for advertising, and do not build profiles from it. It leaves your phone only if you choose to turn on Family Sync, and you can delete it at any time.</p>
 
@@ -55,7 +60,8 @@ nav{background:#fff;border:1px solid #d8d2e0;border-radius:8px;padding:.5em 1em}
 <li><b>Backup files</b>: when you export a backup, the file is created on your phone and saved or shared wherever you choose. We do not receive a copy.</li>
 <li><b>Android automatic backup</b>: if you have Android backup turned on, Android may back up the app's data to your own Google account so it can be restored on a new phone. That backup is managed by Google under your account; we cannot access it.</li>
 <li><b>Photos</b>: you choose photos with Android's system picker; the app does not get access to your whole photo library.</li>
-<li><b>Internet</b>: used only for Family Sync, feedback and Google Play purchases.</li>
+<li><b>Internet</b>: used only for Family Sync, feedback, Google Play purchases and ads in the free version.</li>
+<li><b>Advertising ID</b> (<code>AD_ID</code>): used only by the Google Mobile Ads SDK in the free version (see Ads).</li>
 </ul>
 
 <h2 id="delete">Deleting your data</h2>
@@ -78,7 +84,7 @@ nav{background:#fff;border:1px solid #d8d2e0;border-radius:8px;padding:.5em 1em}
 <p class="muted">App：搖籃日誌（Cradlejot），Android 套件名 <code>com.hearthforge.babylog</code>｜開發者：Hearthforge Studio（個人開發者）｜生效日：2026-12-29｜伺服器位置：台灣｜聯絡信箱：<a href="mailto:wuc623@gmail.com">wuc623@gmail.com</a></p>
 
 <h2>一句話</h2>
-<p>搖籃日誌是給家長與照顧者用的寶寶紀錄。你記的每一筆都存在你的手機上。只有兩種情況資料會傳給我們，而且都是你自己動手才會發生：開啟<b>「家人同步」</b>（寶寶資料與紀錄會上傳到我們的同步伺服器，讓你邀請的家人看得到），或在<b>「回報問題／建議」</b>按下送出。不用帳號，不需要 email 或電話，沒有廣告，沒有分析或廣告 SDK，也不使用 AI。</p>
+<p>搖籃日誌是給家長與照顧者用的寶寶紀錄。你記的每一筆都存在你的手機上。只有兩種情況資料會傳給我們，而且都是你自己動手才會發生：開啟<b>「家人同步」</b>（寶寶資料與紀錄會上傳到我們的同步伺服器，讓你邀請的家人看得到），或在<b>「回報問題／建議」</b>按下送出。不用帳號，不需要 email 或電話，沒有分析 SDK，也不使用 AI。免費版透過 Google AdMob 放少量廣告（見<a href="#ads-zh">廣告</a>），你的紀錄不會交給它。</p>
 
 <h2>只存在手機上的資料</h2>
 <p>預設情況下 App 完全離線就能用。下列資料存在你手機上 App 的私有空間，不會傳給我們：</p>
@@ -100,6 +106,11 @@ nav{background:#fff;border:1px solid #d8d2e0;border-radius:8px;padding:.5em 1em}
 </table></div>
 <p>上表的資料都經由加密連線（HTTPS）傳送。我們不出售這些資料、不用於廣告或建立個人檔案、不提供給第三方。看得到你同步紀錄的人，只有你邀請加入家庭的成員。伺服器發生錯誤時只記錄錯誤類型，不記錄紀錄內容。</p>
 
+<h2 id="ads-zh">廣告（免費版）</h2>
+<p>免費版透過 <b>Google AdMob</b>（Google Mobile Ads SDK）放少量廣告：統計頁、成長頁內容最後一格原生廣告；以及只有你自己按下「看一則廣告，進階功能用 24 小時」才會播的影片廣告。時間軸、計時器、記錄表單都沒有廣告，也不會突然跳出廣告；買了進階版或「去除廣告」一次買斷，原生廣告就不再出現。影片廣告一律靜音。</p>
+<p>要求廣告時，Google Mobile Ads SDK 會蒐集並傳給 Google：裝置的廣告 ID（或應用程式組 ID）、由 IP 位址推算的大概位置、你跟廣告的互動（看到、點擊）、診斷資訊（SDK 的效能與當機）。Google 用來顯示與衡量廣告、分析、防範詐欺。詳見 Google 的揭露頁 https://developers.google.com/admob/android/play-data-disclosure 與「Google 如何使用採用 Google 服務的網站或應用程式所提供的資訊」https://policies.google.com/technologies/partner-sites?hl=zh-TW 。<b>寶寶的紀錄、名字、健康資料一律不會交給廣告 SDK，也不會依健康資料投放個人化廣告。</b>廣告內容分級限 PG，並封鎖約會、減重、藥品與保健食品、賭博、酒精類別。</p>
+<p><b>怎麼關掉個人化廣告：</b>Android 打開「設定 → 隱私權 → 廣告」（或「Google → 廣告」）選「刪除廣告 ID」，所有 App 都不再出個人化廣告。在歐洲經濟區、英國、瑞士，App 顯示廣告前會用 Google 的同意表單問你，之後可在 App「設定 → 隱私選項」隨時更改。買進階版或「去除廣告」後原生廣告完全不出現。</p>
+
 <h2>兒童的資料</h2>
 <p>搖籃日誌的對象是成人，也就是家長與照顧者；它不是給兒童使用的 App，也不預期兒童會使用。紀錄的內容是關於寶寶的，其中一部分與健康有關（生日、餵食、排便、體溫、用藥、成長）。這些資料完全由家長或照顧者輸入與控管，我們不會直接向兒童蒐集任何資料；不出售、不用於廣告、不拿來建立個人檔案。只有你自己開啟家人同步時它才會離開手機，而且你隨時可以刪除。</p>
 
@@ -112,7 +123,8 @@ nav{background:#fff;border:1px solid #d8d2e0;border-radius:8px;padding:.5em 1em}
 <li><b>備份檔</b>：你匯出備份時，檔案在手機上產生，存到或分享到你自己選的位置，我們不會收到。</li>
 <li><b>Android 自動備份</b>：你有開 Android 備份的話，系統可能把 App 資料備份到你自己的 Google 帳戶，換手機時還原。這份備份由 Google 在你的帳戶下管理，我們存取不到。</li>
 <li><b>照片</b>：用 Android 系統的選取畫面挑照片，App 拿不到你整個相簿。</li>
-<li><b>網路</b>：只用於家人同步、回饋與 Google Play 購買。</li>
+<li><b>網路</b>：只用於家人同步、回饋、Google Play 購買與免費版的廣告。</li>
+<li><b>廣告 ID</b>（<code>AD_ID</code>）：只有免費版的 Google Mobile Ads SDK 使用（見「廣告」）。</li>
 </ul>
 
 <h2 id="delete-zh">刪除資料</h2>
